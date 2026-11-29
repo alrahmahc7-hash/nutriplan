@@ -1,0 +1,17 @@
+{
+  "name": "nutriplan",
+  "version": "1.0.0",
+  "description": "Multilingual eating-routine planner based on body weight, with meal tips and a vitamin timetable. Email login, privacy-first.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
